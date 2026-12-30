@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en-IN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AutoCare AI | Car service planner in Bengaluru</title>
+<meta name="description" content="Explore car maintenance services, compare example costs and plan a service visit in Bengaluru with AutoCare AI.">
+<link rel="stylesheet" href="style.css">
+<header id="home"><div class="wrap bar">
+<a class="logo" href="#home"><svg viewBox="0 0 42 34" width="40" fill="#4086ff"><path d="M0 30 17 3h9L9 30zm14 0L28 8l14 22H31l-4-8-5 8z"/></svg>AutoCare<span>AI</span></a>
+<nav><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<button onclick="plan()">Plan a visit ↗</button></div></header>
+<main>
+<section class="hero"><div class="wrap">
+<small><i></i> BENGALURU &nbsp; / &nbsp; CAR SERVICE</small>
+<h1>Car care,<br><span>simplified.</span></h1>
+<p>Explore services, estimate costs and plan your next garage visit in one place.</p>
+<div class="actions"><button onclick="plan()">Get an estimate &nbsp; →</button><a href="#services">View services ↓</a></div>
+</div></section>
+<section class="wrap section" id="services">
+<small>OUR SERVICES</small><h2>What does your car need?</h2>
+<div id="cards"></div>
+<p class="note">Illustrative prices in INR. Actual costs depend on vehicle model, parts and labour.</p>
+</section>
+<div class="bottom"><div class="wrap split">
+<section id="about"><small>ABOUT AUTOCARE AI</small><h2>Plan before you visit.</h2><p>This Bengaluru car service prototype helps drivers compare common workshop services and create a checklist. All estimates use fixed sample prices.</p></section>
+<section id="contact"><small>CONTACT</small><h2>Ask a workshop</h2><p>Prepare an enquiry to share with your preferred garage. This demo does not send messages or reserve appointments.</p><button onclick="plan()">Prepare enquiry →</button></section>
+</div></div>
+</main>
+<dialog aria-labelledby="heading"><button class="close" aria-label="Close" onclick="modal.close()">×</button><small>SERVICE PLANNER</small><h2 id="heading">Your estimate</h2>
+<div id="options"></div><p class="total">Sample total <strong id="sum"></strong></p>
+<label for="model">Car make and model (optional)</label><input id="model" maxlength="70" placeholder="e.g. Maruti Suzuki Swift">
+<label for="day">Preferred date (optional)</label><input type="date" id="day">
+<p class="note">Download a draft to share with a garage. No booking is sent.</p><button id="save">Download enquiry ↓</button></dialog>
+<script src="app.js"></script></html>
